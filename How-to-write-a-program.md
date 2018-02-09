@@ -13,4 +13,5 @@ To compile the program you can set these parameters:
 - `-v` C or MODERN for the variable declaration mode
 
 An example to command would be:
+
 `JCSPTranslate -f HelloWorld.jcsp -s OFF -bco OFF -bct ON -v MODERN`

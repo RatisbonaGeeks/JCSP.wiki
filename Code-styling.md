@@ -39,3 +39,10 @@ for (var i in 2...5)
     secondNumber = add(thirdNumber, 0.3) as Double
 }
 ```
+
+## Variable definition
+There are two possibilities to declare variables.
+- C-Style
+  `Int foo = 42;`
+- Swift Style
+  `var foo : Int = 42`

@@ -11,7 +11,7 @@ To compile the program you can set these parameters:
 - `-bco` ON or OFF for curly brackets for conditions and loops (Standard: OFF)
 - `-bct` ON or OFF for curly brackets for classes and functions (Standard: ON)
 - `-v` C or MODERN for the variable declaration mode (Standard: MODERN)
-
+- `-o` Name of the output file
 An example to command would be:
 
 `JCSPTranslate -f HelloWorld.jcsp -s OFF -bco OFF -bct ON -v MODERN`
